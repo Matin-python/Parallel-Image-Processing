@@ -21,6 +21,14 @@ The same image-processing function is used for all three tiled approaches to ens
 
 
 
+## Limitations
+
+- Performance results depend on hardware specifications, image dimensions, and processing operations.
+- Multiprocessing introduces additional overhead when transferring image data between processes.
+- The current implementation divides the image into four sections and uses four workers.
+- The halo reduces boundary artifacts, but tiled processing may not always produce exactly the same result as processing the entire image in one operation.
+- Benchmark results may vary depending on system load and other running applications.
+
 
 ## Future Improvements
 
