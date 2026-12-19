@@ -1,6 +1,9 @@
-parallel processing with threating
+# Parallel Image Processing System
 
-image processing
+A Python project that explores parallel image processing using **Sequential Processing, Multithreading, and Multiprocessing**. It divides a large image into smaller sections, processes them independently, and combines the results to reconstruct the final image.
+
+The project uses OpenCV for image processing and Python's `concurrent.futures` module to implement parallel execution.
+
 
 
 
