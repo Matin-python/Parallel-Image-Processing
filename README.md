@@ -1,9 +1,20 @@
 # Parallel Image Processing System
 
-A Python project that explores parallel image processing using **Sequential Processing, Multithreading, and Multiprocessing**. It divides a large image into smaller sections, processes them independently, and combines the results to reconstruct the final image.
+A Python project that explores the performance of sequential processing, multithreading, and multiprocessing in image processing using OpenCV.
 
-The project uses OpenCV for image processing and Python's `concurrent.futures` module to implement parallel execution.
+## Overview
 
+This project demonstrates how a large image can be divided into smaller sections and processed using different execution approaches.
+
+The main objective is to compare the performance of:
+
+- Sequential processing
+- Multithreading
+- Multiprocessing
+
+The project uses OpenCV to perform several image-processing operations and Python's `concurrent.futures` module to implement parallel execution.
+
+The same image-processing function is used for all three tiled approaches to ensure a consistent performance comparison.
 
 
 
