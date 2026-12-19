@@ -18,6 +18,28 @@ The same image-processing function is used for all three tiled approaches to ens
 
 
 
+
+
+
+
+## Future Improvements
+
+Possible extensions to this project include:
+
+- Supporting different numbers of image sections and workers.
+- Testing the system with images of different sizes.
+- Adding more image-processing algorithms.
+- Comparing performance on different hardware configurations.
+- Exploring other parallel processing techniques.
+
+
+## Contributing
+
+Contributions, suggestions, and improvements are welcome.
+
+If you find an issue or have an idea for improving the project, feel free to open an issue or submit a pull request.
+
+
 ## License
 
 This project is licensed under the **MIT License**.
