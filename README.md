@@ -57,6 +57,19 @@ The main image-processing pipeline consists of six operations:
 5. **Canny Edge Detection:** Detects edges in the image.
 6. **Morphological Closing:** Connects nearby edge regions and helps close small gaps.
 
+### 3. Image Partitioning
+
+The image is divided into four sections:
+
+- Top-left
+- Top-right
+- Bottom-left
+- Bottom-right
+
+An overlapping border, also known as a *halo*, is added around internal section boundaries to reduce processing artifacts.
+
+After processing, the overlapping areas are removed, and the four sections are combined to reconstruct the final image.
+
 
 
 
