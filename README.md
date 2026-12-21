@@ -40,6 +40,26 @@ The same image-processing function is used for all three tiled approaches to ens
 - **Concurrent Futures:** Implementation of multithreading and multiprocessing.
 
 
+## How It Works
+
+### 1. Image Loading
+
+The project loads an image using OpenCV and examines its dimensions, shape, and data type.
+
+### 2. Image Processing
+
+The main image-processing pipeline consists of six operations:
+
+1. **Grayscale Conversion:** Converts the original BGR image into a single-channel grayscale image.
+2. **Bilateral Filtering:** Reduces noise while preserving important edges.
+3. **Median Filtering:** Removes additional noise using a median filter.
+4. **Gaussian Blurring:** Smooths the image before edge detection.
+5. **Canny Edge Detection:** Detects edges in the image.
+6. **Morphological Closing:** Connects nearby edge regions and helps close small gaps.
+
+
+
+
 
 
 ## Limitations
