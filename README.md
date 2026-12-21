@@ -31,6 +31,14 @@ The same image-processing function is used for all three tiled approaches to ens
 - Verify the correctness of parallel processing results.
 
 
+## Technologies
+
+- **Python:** Main programming language.
+- **OpenCV:** Image processing and computer vision operations.
+- **NumPy:** Image array manipulation and output verification.
+- **Matplotlib:** Image visualization and performance comparison.
+- **Concurrent Futures:** Implementation of multithreading and multiprocessing.
+
 
 
 
