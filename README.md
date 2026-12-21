@@ -17,6 +17,19 @@ The project uses OpenCV to perform several image-processing operations and Pytho
 The same image-processing function is used for all three tiled approaches to ensure a consistent performance comparison.
 
 
+## Features
+
+- Load and process large images using OpenCV.
+- Convert images to grayscale.
+- Apply bilateral, median, and Gaussian filtering.
+- Detect edges using the Canny algorithm.
+- Apply morphological closing.
+- Divide images into four overlapping sections.
+- Reconstruct the processed sections into a complete image.
+- Implement sequential, multithreaded, and multiprocessing approaches.
+- Measure and compare execution times.
+- Verify the correctness of parallel processing results.
+
 
 
 
