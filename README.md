@@ -70,6 +70,22 @@ An overlapping border, also known as a *halo*, is added around internal section 
 
 After processing, the overlapping areas are removed, and the four sections are combined to reconstruct the final image.
 
+### 4. Processing Approaches
+
+**Sequential Processing**
+
+Each image section is processed one after another. This implementation serves as the baseline for the main performance comparison.
+
+**Multithreading**
+
+`ThreadPoolExecutor` is used to process image sections concurrently using multiple threads.
+
+**Multiprocessing**
+
+`ProcessPoolExecutor` is used to process image sections using separate Python processes.
+
+The project also includes a separate full-image sequential baseline using grayscale conversion, Gaussian blurring, and Canny edge detection. This is a basic demonstration and is not included in the main benchmark because it uses a different processing pipeline.
+
 
 
 
