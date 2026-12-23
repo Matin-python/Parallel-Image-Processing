@@ -104,7 +104,7 @@ The measured execution time includes task creation, processing, result collectio
 The following results were obtained using a 4000 × 6000 pixel image:
 
 | Method | Median Execution Time | Speedup |
-|---|---:|---:|
+|---|:---:|:---:|
 | Sequential | 1.4184 s | 1.00× |
 | Multithreading | 0.5072 s | 2.80× |
 | Multiprocessing | 1.2021 s | 1.18× |
@@ -113,6 +113,19 @@ Multithreading achieved the best performance in this experiment, reducing execut
 
 Multiprocessing also improved performance, but its additional overhead made it less effective for this particular workload.
 
+### 6. Output Verification
+
+To verify the correctness of the implementations, NumPy's `array_equal()` function is used to compare their output images.
+
+The results were:
+
+```text
+Sequential vs Threading: True
+Sequential vs Multiprocessing: True
+Different pixels: 0
+```
+
+Both parallel implementations
 
 
 
