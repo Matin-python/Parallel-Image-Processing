@@ -181,6 +181,7 @@ Parallel-Image-Processing/
 |
 ├── Parallel-Image-Processing.ipynb
 ├── image_worker.py
+├── LICENSE
 ├── README.md
 └── requirements.txt
 ```
