@@ -128,6 +128,32 @@ Different pixels: 0
 Both parallel implementations
 
 
+## Installation
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Matin-python/Parallel-Image-Processing.git
+cd Parallel-Image-Processing
+```
+
+### 2. Install the required libraries
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Prepare the input image
+
+Place your input image inside the `images` directory.
+
+Update the image path in the notebook if necessary:
+
+```python
+image_path = "images/sample.jpg"
+```
+
+
 
 
 
