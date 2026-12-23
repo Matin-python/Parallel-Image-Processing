@@ -154,6 +154,23 @@ image_path = "images/sample.jpg"
 ```
 
 
+## How to Run
+
+Open `Parallel-Image-Processing.ipynb` using Jupyter Notebook or VS Code.
+
+Run the notebook cells in order to:
+
+1. Load and visualize the input image.
+2. Define the image-processing and partitioning functions.
+3. Execute sequential tiled processing.
+4. Execute multithreaded processing.
+5. Execute multiprocessing.
+6. Compare execution times.
+7. Verify the output images.
+
+**Note:** The `image_worker.py` file must remain in the project directory because it contains the processing function used by the notebook, including multiprocessing.
+
+
 
 
 
