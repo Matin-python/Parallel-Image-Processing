@@ -186,6 +186,15 @@ Parallel-Image-Processing/
 ```
 
 
+## Requirements
+
+The project uses the following Python libraries:
+
+```text
+numpy
+opencv-python
+matplotlib
+```
 
 
 ## Limitations
