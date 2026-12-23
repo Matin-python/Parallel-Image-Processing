@@ -171,6 +171,19 @@ Run the notebook cells in order to:
 **Note:** The `image_worker.py` file must remain in the project directory because it contains the processing function used by the notebook, including multiprocessing.
 
 
+## Project Structure
+
+```text
+Parallel-Image-Processing/
+│
+├── images
+|   └──sample.jpg
+|
+├── Parallel-Image-Processing.ipynb
+├── image_worker.py
+├── README.md
+└── requirements.txt
+```
 
 
 
