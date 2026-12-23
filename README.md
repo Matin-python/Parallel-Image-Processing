@@ -86,6 +86,34 @@ Each image section is processed one after another. This implementation serves as
 
 The project also includes a separate full-image sequential baseline using grayscale conversion, Gaussian blurring, and Canny edge detection. This is a basic demonstration and is not included in the main benchmark because it uses a different processing pipeline.
 
+### 5. Performance Comparison
+
+The three tiled implementations are evaluated using the same input image and processing function.
+
+The benchmark uses:
+
+- Four workers for parallel execution.
+- One warm-up run.
+- Seven measurement runs.
+- Median execution time for comparison.
+
+The measured execution time includes task creation, processing, result collection, and image reconstruction. Executor creation is excluded from the timed calls.
+
+**Benchmark Results**
+
+The following results were obtained using a 4000 × 6000 pixel image:
+
+| Method | Median Execution Time | Speedup |
+|---|---:|---:|
+| Sequential | 1.4184 s | 1.00× |
+| Multithreading | 0.5072 s | 2.80× |
+| Multiprocessing | 1.2021 s | 1.18× |
+
+Multithreading achieved the best performance in this experiment, reducing execution time by approximately 64.2% compared with sequential tiled processing.
+
+Multiprocessing also improved performance, but its additional overhead made it less effective for this particular workload.
+
+
 
 
 
